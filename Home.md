@@ -17,7 +17,6 @@ c64_assembler counter.bas counter.prg
 ## How it works
 The assembler currently works by applying two sets of manipulations on each line of the Basic source code:  
 
-1. Macro Expansion - Expanding macros to their PETSCII equivalents. For example: `"{CLEAR}"` translates to the PETSCII code of `147`; clear the screen.
+1. Macro Expansion - Expanding macros to their PETSCII equivalents. For example: `"{CLEAR}"` translates to the PETSCII code of `147`; clear the screen. A list of all the available macro expansions can be found [here](https://github.com/stanthesoupking/Commodore64-Assembler/wiki/Macro-Expansions).
 
 2. Basic Keyword Tokenisation - Converts keywords to their tokenised versions so that the Commodore 64 can interpret the program code. For example: `"PRINT"` becomes `153`
-
