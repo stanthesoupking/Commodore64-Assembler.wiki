@@ -1,5 +1,5 @@
 # Commodore 64 Assembler Wiki
-**Written for Version 0.1.2**
+**Written for Version 0.2.0**
 
 This project's primary aim is to make Commodore 64 development on a PC more streamlined. The end goal is a Basic assembler that can automate many tasks which make Commodore 64 development frustrating, such as: line number management and Commodore-unique PETSCII characters. 
 
